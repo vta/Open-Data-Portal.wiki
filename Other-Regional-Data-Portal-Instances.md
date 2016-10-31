@@ -20,4 +20,4 @@ OpenDataPhilly is a portal that provides access to more than 300 data sets, appl
 ## [Humanitarian Data Exchange](https://data.humdata.org/)
 * [GitHub](https://github.com/OCHA-DAP)
 
-The United Nations Office for the Coordination of Humanitarian Affairs (OCHA)](http://www.unocha.org/) manages HDX. OCHA is part of the United Nations Secretariat,responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. The HDX team includes OCHA staff and a number of consultants, and is based in North America, Europe and Africa.
+The [United Nations Office for the Coordination of Humanitarian Affairs (OCHA)](http://www.unocha.org/) manages HDX. OCHA is part of the United Nations Secretariat,responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. The HDX team includes OCHA staff and a number of consultants, and is based in North America, Europe and Africa.
