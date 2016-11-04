@@ -10,3 +10,4 @@ The goals for launching the Open Data Portal include:
     * [Section 508](https://www.section508.gov/)
     * [Website Accessibility Under Title II of the ADA](https://www.ada.gov/pcatoolkit/chap5toolkit.htm)
 * developing and maintaining tools to help with automation of uploading and updating data
+    * [CKAN Uploader](https://github.com/vta/ckan-shp-uploader-python)
