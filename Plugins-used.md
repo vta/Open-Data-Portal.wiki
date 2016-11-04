@@ -1,10 +1,12 @@
 Here are the plugins which are currently in use:
-* [datastore](http://docs.ckan.org/en/latest/maintaining/datastore.html)
+* [DataStore](http://docs.ckan.org/en/latest/maintaining/datastore.html)
+* [DataPusher](http://docs.ckan.org/projects/datapusher/en/latest/)
 * stats
 * text_view
 * image_view
 * webpage_view
 * recline_view, recline_map_view, recline_graph_view, and recline_grid_view all part of the [Recline JavaScript Library](https://github.com/okfn/recline/)
+
 
 
 Here are plugins which are being considered for use:
