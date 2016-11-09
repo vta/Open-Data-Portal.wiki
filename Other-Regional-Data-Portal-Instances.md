@@ -11,6 +11,7 @@ The Helsinki Region Infoshare (HRI) service aims to make regional information qu
 
 ## [Western Pennsylvania Regional Data Center](http://www.wprdc.org/)
 * [GitHub](https://github.com/WPRDC)
+
 The Western Pennsylvania Regional Data Center supports key community initiatives by making public information easier to find and use. The Data Center provides a technological and legal infrastructure for data sharing to support a growing ecosystem of data providers and data users. The Data Center maintains Allegheny County and the City of Pittsburgh’s open data portal, and provides a number of services to data publishers and users. The Data Center also hosts datasets from these and other public sector agencies, academic institutions, and non-profit organizations. The Data Center is managed by the University of Pittsburgh’s Center for Social and Urban Research, and is a partnership of the University, Allegheny County and the City of Pittsburgh.
 
 
