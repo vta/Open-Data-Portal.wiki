@@ -15,3 +15,4 @@ Here are plugins which are being considered for use:
 * [pdf_view](https://github.com/ckan/ckanext-pdfview)
 * [data-proxy](https://github.com/cphsolutionslab/ckanext-dataproxy)
 * resource_proxy
+* [OpenRefine CKAN Connector](http://extensions.ckan.org/extension/openrefine-ckan/)
