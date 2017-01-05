@@ -1,6 +1,7 @@
 Here are the plugins which are currently in use:
 * [DataStore](http://docs.ckan.org/en/latest/maintaining/datastore.html)
 * [DataPusher](http://docs.ckan.org/projects/datapusher/en/latest/)
+* [ckanext-envvars](https://github.com/okfn/ckanext-envvars)
 * stats
 * text_view
 * image_view
