@@ -10,6 +10,7 @@ Here are the plugins which are currently in use:
 * [ckanext-mapviews](https://github.com/ckan/ckanext-mapviews)
 * [pdf_view](https://github.com/ckan/ckanext-pdfview)
 * [ckanext-cloudstorage](https://github.com/open-data/ckanext-cloudstorage), for S3 storage
+* [googleanalytics](https://github.com/ckan/ckanext-googleanalytics)
 
 
 Here are plugins which are being considered for use:
