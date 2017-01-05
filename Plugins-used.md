@@ -10,11 +10,12 @@ Here are the plugins which are currently in use:
 * [ckanext-mapviews](https://github.com/ckan/ckanext-mapviews)
 * [pdf_view](https://github.com/ckan/ckanext-pdfview)
 * [ckanext-cloudstorage](https://github.com/open-data/ckanext-cloudstorage), for S3 storage
-* [googleanalytics](https://github.com/ckan/ckanext-googleanalytics)
+
 
 
 Here are plugins which are being considered for use:
-* [~~CKAN CloudConnector~~](https://github.com/DataShades/ckanext-cloudconnector) - [currently not working](https://github.com/DataShades/ckanext-cloudconnector/issues/3)
+* [googleanalytics](https://github.com/ckan/ckanext-googleanalytics)
+* [~~CKAN CloudConnector~~](https://github.com/DataShades/ckanext-cloudconnector) - [no longer maintained](https://github.com/DataShades/ckanext-cloudconnector/issues/3)
 * spatial_metadata and spatial_query, part of [ckanext-spatial](http://docs.ckan.org/projects/ckanext-spatial/en/release-v1.8/)
 * [OpenRefine CKAN Connector](http://extensions.ckan.org/extension/openrefine-ckan/)
 * [ckanext-dcat](https://github.com/ckan/ckanext-dcat): allow CKAN to expose and consume metadata from other catalogs using RDF documents serialized using the Data Catalog Vocabulary (DCAT).
